@@ -1,2 +1,2 @@
 # Operating-Systems-Lab
-Operating Systems Experiments-2(2)
+Operating Systems Experiments
